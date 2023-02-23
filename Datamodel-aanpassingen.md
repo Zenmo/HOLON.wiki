@@ -1,8 +1,8 @@
 ## Nieuwe energy assets 
 
--ElectricHOB, GasHOB 
+### ElectricHOB, GasHOB 
 
--Extra production asset type (heat producer asset) met delivery temperature:
+### Extra production asset type (heat producer asset) met delivery temperature:
 
 ```python
 class ProductionAssetTypeEnum(Enum):
@@ -26,9 +26,7 @@ class HeatProductionAsset(ProductionAsset):
     deliveryTemp_degC: float
 ``` 
 
--DieselVehicle (is deze nieuw??)
-
--Gridnodes met energy assets. 
+### Lijst conversion assets uitgebreid
 
 ```python
 class ConversionAssetTypeEnum(Enum):
@@ -45,6 +43,9 @@ class ConversionAssetTypeEnum(Enum):
     curtailer = "CURTAILER"
     methane_chp = "METHANE_CHP"
 ```
+### Gridnodes met energy assets. 
+
+<waar zit dit??>
 
 
 ## Contracten 
