@@ -63,6 +63,10 @@ class HeatGridNode(GridNode):
     assets = []
 ```
 
+### housegridconnection:  
+-smart_assets = SmartAssetsEnum.false 
+-pricelevel_low_dif_from_avg_eurpkWh = 0.02 
+-pricelevel_high_dif_from_avg_eurpkWh = 0.01 
 
 
 ## Contracten 
@@ -184,17 +188,7 @@ class Actor(BaseModel, extra=Extra.forbid):
 
 highrise = "HIGHRISE" 
 
-  
-
-### housegridconnection:  
-
--smart_assets = SmartAssetsEnum.false 
-
--pricelevel_low_dif_from_avg_eurpkWh = 0.02 
-
--pricelevel_high_dif_from_avg_eurpkWh = 0.01 
-
-  
+ 
 
 ### ProductionCategoryEnum: 
 
