@@ -157,6 +157,33 @@ class Actor(BaseModel, extra=Extra.forbid):
 
 ## ETM-opschalings parameters? Onderdeel datamodel? 
 
+Op dit moment staan er een aantal opschalings-parameters in de case files, zoals voor de bedrijventerrein-case bijvoorbeeld:
+
+```python
+etm_upscale_slider_settings = {
+    "share_of_electric_trucks": 100,  # Impacts costs, HV netload, sustainability and selfsufficiency
+    "installed_energy_grid_battery": 0,
+    "share_of_buildings_with_solar_panels": 0,
+    # "fooled_you": -100,  # so you can just add any silly etm_key, it will just be ignored...
+}
+
+
+curve_mapping_for_upscaling = {
+    "totalEHGVHourlyChargingProfile_kWh": "totalEHGVHourlyChargingProfile_kWh",
+    "totalGridBatteryHourlyChargingProfile_kWh": "totalBatteryHourlyChargingProfile_kWh",
+    # "haha": "totalBatteryHourlyChargingProfile_kWh", # so you can just add any silly etm_key, it will just be ignored...
+}
+
+payload = Payload(
+    actors=actors,
+    gridconnections=gridconnections,
+    gridnodes=gridnodes,
+    policies=policies,
+    etm_upscale_sliders=etm_upscale_slider_settings,
+    etm_upscale_curve_labels=curve_mapping_for_upscaling,
+)
+```
+Wellicht kunnen we dit voor nu via de json-wildcards toevoegen aan een scenario?
 
 ## Enums
 
