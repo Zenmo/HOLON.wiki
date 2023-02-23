@@ -84,12 +84,21 @@ class TransportContract(Contract):
 
 ## Aanpassingen actoren (attributen) 
 
--Attribuut parentActor vervalt 
+```python
+class ActorTypeEnum(Enum):
+    gridoperator = "GRIDOPERATOR"
+    administrativeholon = "ADMINISTRATIVEHOLON"
+    energyholon = "ENERGYHOLON"
+    connectionowner = "CONNECTIONOWNER"
+    energysupplier = "ENERGYSUPPLIER"
 
--‘Type’ wordt 'group’ (voor actor-groepen in kostenmodule) -> dit is eigenlijk een enum, maar wel met verschillende opties per case. Waar vast te leggen? 
-
--Optioneel attribuut ‘subgroup’ toevoegen aan actor. (voor actor-kosten module) 
-
+class Actor(BaseModel, extra=Extra.forbid):
+    category: ActorTypeEnum
+    group: str
+    subgroup = ""
+    id: str
+    contracts = []  # Optional[List[Contract]]
+```
 
 ## ETM-opschalings parameters? Onderdeel datamodel? 
 
