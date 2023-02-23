@@ -60,16 +60,16 @@ datamodel\gridnodes.py:
 class HeatGridNode(GridNode):
     type: HeatGridTypeEnum
     category = "HEAT"
-    assets = []
+    assets = []  ## --> nieuw!
 ```
 
 ### housegridconnection:  
 in gridconnections.py:
 
 ```python
-smart_assets = SmartAssetsEnum.false 
-pricelevel_low_dif_from_avg_eurpkWh = 0.02 
-pricelevel_high_dif_from_avg_eurpkWh = 0.01 
+smart_assets = SmartAssetsEnum.false  ## --> nieuw!
+pricelevel_low_dif_from_avg_eurpkWh = 0.02  ## --> nieuw!
+pricelevel_high_dif_from_avg_eurpkWh = 0.01  ## --> nieuw!
 ```
 
 ## Contracten 
