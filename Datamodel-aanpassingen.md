@@ -1,7 +1,5 @@
 ## Nieuwe energy assets 
 
-### ElectricHOB, GasHOB 
-
 ### Extra production asset type (heat producer asset) met delivery temperature:
 
 ```python
@@ -44,6 +42,10 @@ class ConversionAssetTypeEnum(Enum):
     methane_chp = "METHANE_CHP"
 ```
 ### Gridnodes met energy assets. 
+
+<waar zit dit??>
+
+### ElectricHOB, GasHOB 
 
 <waar zit dit??>
 
