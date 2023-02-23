@@ -43,7 +43,7 @@ class ConversionAssetTypeEnum(Enum):
     curtailer = "CURTAILER"
     methane_chp = "METHANE_CHP"
 ```
-### ElectricHOB, GasHOB 
+### ElectricHOB 
 
 In consumption.py:
 
@@ -51,6 +51,9 @@ In consumption.py:
 class ElectricHob(ConsumptionAsset):
     capacity_kW: float
 ```
+### GasHOB
+? 
+
 ## Extra velden in objecten
 
 ### Gridnodes met energy assets. 
