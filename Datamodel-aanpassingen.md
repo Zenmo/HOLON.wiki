@@ -1,3 +1,5 @@
+Eigenlijk is het datamodel zoals dat nu in de cloudclient-repo, branch main-gillis staat de beste referentie. Maar hieronder alsnog een samenvatting van de belangrijkste veranderingen sinds de MVP.
+
 ## Nieuwe energy assets 
 
 ### Extra production asset type (heat producer asset) met delivery temperature:
