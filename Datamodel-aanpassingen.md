@@ -2,7 +2,29 @@
 
 -ElectricHOB, GasHOB 
 
--Extra production asset type (heat producer asset) met delivery temperature, 
+-Extra production asset type (heat producer asset) met delivery temperature:
+
+```python
+class ProductionAssetTypeEnum(Enum):
+    photovoltaic = "PHOTOVOLTAIC"
+    windmill = "WINDMILL"
+    residualheatHT = "RESIDUALHEATHT"
+    residualheatLT = "RESIDUALHEATLT"
+
+class ProductionAsset(EnergyAsset):
+    category = "PRODUCTION"
+    type: ProductionAssetTypeEnum
+    name: str
+
+
+class ElectricProductionAsset(ProductionAsset):
+    capacityElectricity_kW: float
+
+
+class HeatProductionAsset(ProductionAsset):
+    capacityHeat_kW: float
+    deliveryTemp_degC: float
+``` 
 
 -DieselVehicle (is deze nieuw??)
 
