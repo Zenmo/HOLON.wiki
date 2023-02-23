@@ -43,6 +43,16 @@ class ConversionAssetTypeEnum(Enum):
     curtailer = "CURTAILER"
     methane_chp = "METHANE_CHP"
 ```
+### ElectricHOB, GasHOB 
+
+In consumption.py:
+
+```python
+class ElectricHob(ConsumptionAsset):
+    capacity_kW: float
+```
+## Extra velden in objecten:
+
 ### Gridnodes met energy assets. 
 datamodel\gridnodes.py:
 
@@ -53,14 +63,7 @@ class HeatGridNode(GridNode):
     assets = []
 ```
 
-### ElectricHOB, GasHOB 
 
-In consumption.py:
-
-```python
-class ElectricHob(ConsumptionAsset):
-    capacity_kW: float
-```
 
 ## Contracten 
 
