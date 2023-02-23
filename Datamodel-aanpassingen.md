@@ -1,17 +1,3 @@
-
-* Flinkelijst
-* Grote lijst hoor
-
-
-```json
-{
-    "hallo": "world"
-} 
-
-```
-
-Copy-paste uit word:
-
 ## Nieuwe energy assets 
 
 -Elektrolyser 
