@@ -142,14 +142,6 @@ class Actor(BaseModel, extra=Extra.forbid):
 
 ## Enums
 
-### Conversion asset types: 
-
--diesel_vehicle = "DIESEL_VEHICLE" 
-
--methane_chp = "METHANE_CHP" 
-
--heat_pump_water = "HEAT_PUMP_WATER" 
-
 ### AmbientTempTypeEnum 
 
 -water = "WATER" 
