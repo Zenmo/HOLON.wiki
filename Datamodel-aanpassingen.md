@@ -51,7 +51,7 @@ In consumption.py:
 class ElectricHob(ConsumptionAsset):
     capacity_kW: float
 ```
-## Extra velden in objecten:
+## Extra velden in objecten
 
 ### Gridnodes met energy assets. 
 datamodel\gridnodes.py:
