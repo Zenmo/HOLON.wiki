@@ -44,8 +44,14 @@ class ConversionAssetTypeEnum(Enum):
     methane_chp = "METHANE_CHP"
 ```
 ### Gridnodes met energy assets. 
+datamodel\gridnodes.py
 
-<waar zit dit??>
+```python
+class HeatGridNode(GridNode):
+    type: HeatGridTypeEnum
+    category = "HEAT"
+    assets = []
+```
 
 ### ElectricHOB, GasHOB 
 
