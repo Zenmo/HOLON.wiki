@@ -38,7 +38,7 @@ class ConversionAssetTypeEnum(Enum):
     heat_pump_water = "HEAT_PUMP_WATER"
     hydrogen_furnace = "HYDROGEN_FURNACE"
     methane_furnace = "METHANE_FURNACE"
-    diesel_vehicle = "DIESEL_VEHICLE"
+    # diesel_vehicle = "DIESEL_VEHICLE" # Verplaatst naar consumption-assets!
     electrolyser = "ELECTROLYSER"
     curtailer = "CURTAILER"
     methane_chp = "METHANE_CHP"
