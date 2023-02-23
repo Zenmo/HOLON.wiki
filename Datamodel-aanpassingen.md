@@ -30,7 +30,7 @@ class HeatProductionAsset(ProductionAsset):
 
 ```python
 class ConversionAssetTypeEnum(Enum):
-    boiler = "BOILER"
+    electric_heater = "ELECTRIC_HEATER"
     gas_burner = "GAS_BURNER"
     heat_delivery_set = "HEAT_DELIVERY_SET"
     heat_pump_air = "HEAT_PUMP_AIR"
@@ -43,16 +43,9 @@ class ConversionAssetTypeEnum(Enum):
     curtailer = "CURTAILER"
     methane_chp = "METHANE_CHP"
 ```
-### ElectricHOB 
+### ElectricHOB en GasHOB
 
-In consumption.py:
-
-```python
-class ElectricHob(ConsumptionAsset):
-    capacity_kW: float
-```
-### GasHOB
-? 
+Dit zijn beide conversion asses, ElectricHOB gebruikt de bestaande asset "ELECTRIC_HEATER", GasHOB gebruikt de bestaande asset "GAS_BURNER"
 
 ## Extra velden in objecten
 
