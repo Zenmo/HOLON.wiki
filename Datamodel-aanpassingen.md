@@ -1,9 +1,5 @@
 ## Nieuwe energy assets 
 
--Elektrolyser 
-
--Curtailer 
-
 -ElectricHOB, GasHOB 
 
 -Extra production asset type (heat producer asset) met delivery temperature, 
@@ -11,6 +7,22 @@
 -DieselVehicle (is deze nieuw??)
 
 -Gridnodes met energy assets. 
+
+```python
+class ConversionAssetTypeEnum(Enum):
+    boiler = "BOILER"
+    gas_burner = "GAS_BURNER"
+    heat_delivery_set = "HEAT_DELIVERY_SET"
+    heat_pump_air = "HEAT_PUMP_AIR"
+    heat_pump_ground = "HEAT_PUMP_GROUND"
+    heat_pump_water = "HEAT_PUMP_WATER"
+    hydrogen_furnace = "HYDROGEN_FURNACE"
+    methane_furnace = "METHANE_FURNACE"
+    diesel_vehicle = "DIESEL_VEHICLE"
+    electrolyser = "ELECTROLYSER"
+    curtailer = "CURTAILER"
+    methane_chp = "METHANE_CHP"
+```
 
 
 ## Contracten 
