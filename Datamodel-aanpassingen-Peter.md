@@ -57,8 +57,8 @@ Verder zijn er een aantal wijzigingen in de velden van de gridconnection:
       {
         "type": "ELECTRIC_HOB",
         "name": "Electric hob", // name can be anything
-        "category": "CONSUMPTION",
-        "capacity_kW": 5.0 //fixed value
+        "category": "CONVERSION",
+        "capacityElectricity_kW": 5.0 //fixed value
       },
       {
         "type": "STORAGE_HEAT",
