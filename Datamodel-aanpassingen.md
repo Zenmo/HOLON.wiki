@@ -75,8 +75,12 @@ in gridconnections.py:
 
 ```python
 smart_assets = SmartAssetsEnum.false  ## --> nieuw!
-pricelevel_low_dif_from_avg_eurpkWh = 0.02  ## --> nieuw!
-pricelevel_high_dif_from_avg_eurpkWh = 0.01  ## --> nieuw!
+temp_setpoint_night_degC: 14.0 ## --> uniform distrubtion e.g. 13-18   
+temp_setpoint_night_start_hr: 22.5 ## --> uniform distribution e.g. 21-23.5
+temp_setpoint_day_degC: 20.0 ## -->uniform distribution e.g. 18-23
+temp_setpoint_day_start_hr: 6.0 ## -->uniform distribution e.g. 6.5-9.0
+pricelevel_low_dif_from_avg_eurpkWh: 0.05 ## -->uniform distribution
+pricelevel_high_dif_from_avg_eurpkWh: 0.03 ## -->uniform distribution with dependency on the pricelevel_low
 ```
 
 ## Contracten 
