@@ -47,6 +47,25 @@ class ConversionAssetTypeEnum(Enum):
 
 Dit zijn beide conversion asses, ElectricHOB gebruikt de bestaande asset "ELECTRIC_HEATER", GasHOB gebruikt de bestaande asset "GAS_BURNER"
 
+In de JSON zien ze er alsvolgt uit:
+```
+      {
+        "type": "GAS_PIT",
+        "name": "Gas pit", //name can be anything
+        "eta_r": 0.75,  //fixed value
+        "category": "CONVERSION",
+        "capacityHeat_kW": 8.0 //fixed value
+      },
+      {
+        "type": "ELECTRIC_HOB",
+        "name": "Electric hob", // name can be anything
+        "category": "CONVERSION",
+        "eta_r": 0.95,  //fixed value
+        "capacityElectricity_kW": 5.0 //fixed value
+      }
+
+```
+
 ### Diesel_vehicle
 
 Dit is een consumption-asset geworden:
@@ -57,6 +76,46 @@ class DieselVehicleAsset(ConsumptionAsset):
     energyConsumption_kWhpkm = 0.8
     type = ConsumptionAssetTypeEnum.diesel_vehicle
     vehicleScaling = 1
+```
+
+### Heatmodel en heatbuffer
+
+Heatmodellen en heatbuffers zijn in het datamodel niet nieuwe assets. Het zijn beiden assets van het bestaande type STORAGE_HEAT.
+
+Maar wat nieuw is, is dat de input JSON nu input voor deze assets verwacht.
+
+Gridconnections van het type huishouden moeten een heatmodel hebben, gebouwen kunnen een heatmodel hebben.
+
+```
+      {
+        "type": "HEATMODEL",	
+        "category": "STORAGE",
+        "name": "Store heat mass", //name can be anything
+        "capacityHeat_kW": 100.0,  //fixed value
+        "initial_temperature_degC": 20.0,   //fixed value
+        "minTemp_degC": -10.0,   //fixed value
+        "maxTemp_degC": 50.0,    //fixed value
+        "lossfactor_WpK": 70.0, //can be anything between 150-30, dependend on housetype and isolation level
+        "heatCapacity_JpK": 10000000.0 //differs per housetype
+      }
+```
+
+Gridconnections kunnen ook een heatbuffer hebben als ze een warmtepomp hebben. Bij huishoudens komen deze alsvolgt in de JSON terug:
+
+```
+      {
+        "type": "STORAGE_HEAT",
+        "name": "Household heat buffer", // name can be anything
+        "category": "STORAGE",
+        "capacityHeat_kW": 4.0,  //fixed value
+        "initial_temperature_degC": 40.0, //fixed value
+        "minTemp_degC": 25,  //fixed value
+        "maxTemp_degC": 80,  //fixed value
+        "setTemp_degC": 30,  //fixed value
+        "lossFactor_WpK": 0.0,  //fixed value
+        "heatCapacity_JpK": 1200000.0,  //uniform distribtion like : 1,000,000 to 1.500.000
+        "ambientTempType": "AIR"
+      }
 ```
 
 ## Extra velden in objecten
