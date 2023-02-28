@@ -53,6 +53,7 @@ Dit is een consumption-asset geworden:
 
 ```python
 class DieselVehicleAsset(ConsumptionAsset):
+    name : str
     energyConsumption_kWhpkm = 0.8
     type = ConsumptionAssetTypeEnum.diesel_vehicle
     vehicleScaling = 1
