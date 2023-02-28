@@ -2,10 +2,10 @@ Peter heeft 5 nieuwe energy assets toegevoegd van het type: HEATMODEL, GAS_PIT, 
 De velden van iedere asset incl hoe de preprocesser er om moet gaan staat in het voorbeeld hieronder.
 De exacte waarden en verdelingen van al die velden zijn nog niet definitief bepaald, maar de waarden hieronder gegeven kunnen in eerste instantie worden toegepast
 
-Verder zijn er een aantal wijzigingen in de velden van de gridconnection:
+Verder zijn er een aantal wijzigingen in de velden van gridconnections voor huishoudens:
 * insulation_label -> niet meer nodig voor modelrun
-* vier velden die de thermostaat regelen
-* twee velden die prijsgevoeligheid bepalen
+* vier optionele velden die de thermostaat regelen
+* twee optionele velden die prijsgevoeligheid bepalen
 
 ```[
   {
@@ -33,9 +33,9 @@ Verder zijn er een aantal wijzigingen in de velden van de gridconnection:
         "category": "STORAGE",
         "name": "Store heat mass", //name can be anything
         "capacityHeat_kW": 100.0,  //fixed value
-        "Tinit": 20.0,   //fixed value
-        "Tmin": -10.0,   //fixed value
-        "Tmax": 50.0,    //fixed value
+        "initial_temperature_degC": 20.0,   //fixed value
+        "minTemp_degC": -10.0,   //fixed value
+        "maxTemp_degC": 50.0,    //fixed value
         "lossfactor_WpK": 70.0, //can be anything between 150-30, dependend on housetype and isolation level
         "heatCapacity_JpK": 10000000.0 //differs per housetype
       },
