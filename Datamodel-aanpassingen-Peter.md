@@ -42,23 +42,23 @@ Verder zijn er een aantal wijzigingen in de velden van de gridconnection:
       {
         "type": "GAS_PIT",
         "name": "Gas pit", //name can be anything
-        "eta_r": 0.40,  //fixed value
+        "eta_r": 0.75,  //fixed value
         "category": "CONVERSION",
-        "capacityHeat_kW": 5.0 //fixed value
-      },
-      {
-        "type": "DIESEL_VEHICLE",
-        "name": "Vehicle",
-        "category": "CONVERSION",
-        "energyConsumption_kWhpkm": 0.8, //fixed value (may get update)
-        "vehicleScaling": 1,  // integers 
-        "eta_r": 0.95   //fixed value
+        "capacityHeat_kW": 10.5*0.75 //fixed value
       },
       {
         "type": "ELECTRIC_HOB",
         "name": "Electric hob", // name can be anything
         "category": "CONVERSION",
+        "eta_r": 0.95,  //fixed value
         "capacityElectricity_kW": 5.0 //fixed value
+      },
+      {
+        "type": "DIESEL_VEHICLE",
+        "name": "Diesel_Vehicle",
+        "category": "CONSUMPTION",
+        "energyConsumption_kWhpkm": 0.8, //fixed value (may get update)
+        "vehicleScaling": 1,  // integers 
       },
       {
         "type": "STORAGE_HEAT",
