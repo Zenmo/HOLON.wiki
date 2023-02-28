@@ -206,8 +206,9 @@ Wellicht kunnen we dit voor nu via de json-wildcards toevoegen aan een scenario?
 -residualheatHT = "RESIDUALHEATHT" 
 -residualheatLT = "RESIDUALHEATLT"   
 
-### Consumption asset type: 
+### Conversion asset type: 
 -electric_hob = "ELECTRIC_HOB" 
+-gas_pit = "GAS_PIT"
 
 ### HeatGridTypeEnum 
 
