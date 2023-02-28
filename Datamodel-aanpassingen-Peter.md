@@ -44,7 +44,7 @@ Verder zijn er een aantal wijzigingen in de velden van de gridconnection:
         "name": "Gas pit", //name can be anything
         "eta_r": 0.75,  //fixed value
         "category": "CONVERSION",
-        "capacityHeat_kW": 10.5*0.75 //fixed value
+        "capacityHeat_kW": 8.0 //fixed value
       },
       {
         "type": "ELECTRIC_HOB",
