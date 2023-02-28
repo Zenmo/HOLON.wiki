@@ -131,7 +131,7 @@ class HeatGridNode(GridNode):
 ```
 
 ### housegridconnection:  
-in gridconnections.py, extra **optionele **attributen:
+in gridconnections.py, extra **optionele** attributen:
 
 ```python
 smart_assets = SmartAssetsEnum.false  ## --> nieuw!
