@@ -262,6 +262,18 @@ Wellicht kunnen we dit voor nu via de json-wildcards toevoegen aan een scenario?
 
 ## Enums
 
+### ChargingModeEnum
+
+Optie 'simple' toegevoegd
+
+```python
+class ChargingModeEnum(Enum):
+    max_power = "MAX_POWER"
+    max_spread = "MAX_SPREAD"
+    cheap = "CHEAP"
+    simple = "SIMPLE"
+```
+
 ### AmbientTempTypeEnum 
 
 -water = "WATER" 
