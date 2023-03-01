@@ -35,56 +35,25 @@ class CookingConversionAsset(ConversionAsset):
 
 
 ### Diesel_vehicle
-
-Dit is een consumption-asset geworden:
-
-```python
-class DieselVehicleAsset(ConsumptionAsset):
-    name : str
-    energyConsumption_kWhpkm = 0.8
-    type = ConsumptionAssetTypeEnum.diesel_vehicle
-    vehicleScaling = 1
-```
+1. Ik weet niet waarom dit belangrijk was, maar het heeft echt tot gezeik geleid. Heb het op kunnen lossen.
 
 ### Heatmodel en heatbuffer
 
-Heatmodellen en heatbuffers zijn in het datamodel niet nieuwe assets. Het zijn beiden assets van het bestaande type STORAGE_HEAT.
+> Heatmodellen en heatbuffers zijn in het datamodel niet nieuwe assets. Het zijn beiden assets van het bestaande type STORAGE_HEAT. Maar wat nieuw is, is dat de input JSON nu input voor deze assets verwacht.
 
-Maar wat nieuw is, is dat de input JSON nu input voor deze assets verwacht.
+Het is een variant op de class `HeatStorageAsset` bedoel je? Daarnaast zie ik een nieuw veld: 
+1. `initial_temperature_degC`
 
-Gridconnections van het type huishouden moeten een heatmodel hebben, gebouwen kunnen een heatmodel hebben.
+En heeft het niet de volgende velden:
+1. `setTemp_degC`
+2. `ambientTempType`
 
-```
-      {
-        "type": "HEATMODEL",	
-        "category": "STORAGE",
-        "name": "Store heat mass", //name can be anything
-        "capacityHeat_kW": 100.0,  //fixed value
-        "initial_temperature_degC": 20.0,   //fixed value
-        "minTemp_degC": -10.0,   //fixed value
-        "maxTemp_degC": 50.0,    //fixed value
-        "lossfactor_WpK": 70.0, //can be anything between 150-30, dependend on housetype and isolation level
-        "heatCapacity_JpK": 10000000.0 //differs per housetype
-      }
-```
+Die heb allemaal als verplicht aangenomen voor `HeatStorageAsset`. Daarnaast `HEATMODEL` toegevoegd als optie.
 
-Gridconnections kunnen ook een heatbuffer hebben als ze een warmtepomp hebben. Bij huishoudens komen deze alsvolgt in de JSON terug:
+> Gridconnections van het type huishouden moeten een heatmodel hebben, gebouwen kunnen een heatmodel hebben. Gridconnections kunnen ook een heatbuffer hebben als ze een warmtepomp hebben. Bij huishoudens komen deze alsvolgt in de JSON terug:
 
-```
-      {
-        "type": "STORAGE_HEAT",
-        "name": "Household heat buffer", // name can be anything
-        "category": "STORAGE",
-        "capacityHeat_kW": 4.0,  //fixed value
-        "initial_temperature_degC": 40.0, //fixed value
-        "minTemp_degC": 25,  //fixed value
-        "maxTemp_degC": 80,  //fixed value
-        "setTemp_degC": 30,  //fixed value
-        "lossFactor_WpK": 0.0,  //fixed value
-        "heatCapacity_JpK": 1200000.0,  //uniform distribtion like : 1,000,000 to 1.500.000
-        "ambientTempType": "AIR"
-      }
-```
+Heb ik geimplementeerd als voorwaarden voor opslaan bij `GridConnections`.
+
 
 ## Extra velden in objecten
 
