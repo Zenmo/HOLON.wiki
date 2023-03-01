@@ -3,7 +3,7 @@ Eigenlijk is het datamodel zoals dat nu in de cloudclient-repo, branch main-gill
 ## Nieuwe energy assets 
 
 ### Extra production asset type (heat producer asset) met delivery temperature:
-1. Heat producer asset bestond al!
+1. Heat producer asset bestond al! (alleen veld temp toegevoegd)
 
 ### Lijst conversion assets uitgebreid
 
