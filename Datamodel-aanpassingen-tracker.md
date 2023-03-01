@@ -3,28 +3,7 @@ Eigenlijk is het datamodel zoals dat nu in de cloudclient-repo, branch main-gill
 ## Nieuwe energy assets 
 
 ### Extra production asset type (heat producer asset) met delivery temperature:
-
-```python
-class ProductionAssetTypeEnum(Enum):
-    photovoltaic = "PHOTOVOLTAIC"
-    windmill = "WINDMILL"
-    residualheatHT = "RESIDUALHEATHT"
-    residualheatLT = "RESIDUALHEATLT"
-
-class ProductionAsset(EnergyAsset):
-    category = "PRODUCTION"
-    type: ProductionAssetTypeEnum
-    name: str
-
-
-class ElectricProductionAsset(ProductionAsset):
-    capacityElectricity_kW: float
-
-
-class HeatProductionAsset(ProductionAsset):
-    capacityHeat_kW: float
-    deliveryTemp_degC: float
-``` 
+1. Heat producer asset bestond al!
 
 ### Lijst conversion assets uitgebreid
 
