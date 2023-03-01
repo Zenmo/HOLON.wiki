@@ -9,27 +9,30 @@ Eigenlijk is het datamodel zoals dat nu in de cloudclient-repo, branch main-gill
 1. Done
 
 ### ElectricHOB en GasHOB
+1. `ELECTRIC_HOB` en `GAS_PIT` zijn nieuwe types? Komen niet overeen met `ELECTRIC_HEATER` of `GAS_BURNER`.
+2. `ELECTRIC_HOB` heeft de velden van `ElectricCoversionAsset`
+3. Gekozen om een nieuw model toe te voegen `CookingConversionAsset` die beide velden heeft e/h maar valideert op basis van het type
 
-Dit zijn beide conversion asses, ElectricHOB gebruikt de bestaande asset "ELECTRIC_HEATER", GasHOB gebruikt de bestaande asset "GAS_BURNER"
+```python
+class CookingConversionAssetTypes(models.TextChoices):
+    ELECTRIC_HOB = "ELECTRIC_HOB"
+    GAS_PIT = "GAS_PIT"
 
-In de JSON zien ze er alsvolgt uit:
+class CookingConversionAsset(ConversionAsset):
+    type = models.CharField(max_length=255, choices=CookingConversionAssetTypes.choices)
+    capacityHeat_kW = models.FloatField(blank=True, null=True)
+    capacityElectricity_kW = models.FloatField(blank=True, null=True)
+
+    def clean(self) -> None:
+        if self.type is CookingConversionAssetTypes.GAS_PIT and (self.capacityHeat_kW is None or self.capacityElectricity_kW is not None):
+            raise ValueError("Type 'GAS_PIT' only works with capacityHeat_kW")
+        if self.type is CookingConversionAssetTypes.ELECTRIC_HOB and (self.capacityElectricity_kW is None or self.capacityHeat_kW is not None):
+            raise ValueError("Type 'ELECTRIC_HOB' only works with capacityElectricity_kW")
+
+        return super().clean()
+
 ```
-      {
-        "type": "GAS_PIT",
-        "name": "Gas pit", //name can be anything
-        "eta_r": 0.75,  //fixed value
-        "category": "CONVERSION",
-        "capacityHeat_kW": 8.0 //fixed value
-      },
-      {
-        "type": "ELECTRIC_HOB",
-        "name": "Electric hob", // name can be anything
-        "category": "CONVERSION",
-        "eta_r": 0.95,  //fixed value
-        "capacityElectricity_kW": 5.0 //fixed value
-      }
 
-```
 
 ### Diesel_vehicle
 
