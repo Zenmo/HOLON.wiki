@@ -6,22 +6,8 @@ Eigenlijk is het datamodel zoals dat nu in de cloudclient-repo, branch main-gill
 1. Heat producer asset bestond al! (alleen veld temp toegevoegd)
 
 ### Lijst conversion assets uitgebreid
+1. Done
 
-```python
-class ConversionAssetTypeEnum(Enum):
-    electric_heater = "ELECTRIC_HEATER"
-    gas_burner = "GAS_BURNER"
-    heat_delivery_set = "HEAT_DELIVERY_SET"
-    heat_pump_air = "HEAT_PUMP_AIR"
-    heat_pump_ground = "HEAT_PUMP_GROUND"
-    heat_pump_water = "HEAT_PUMP_WATER"
-    hydrogen_furnace = "HYDROGEN_FURNACE"
-    methane_furnace = "METHANE_FURNACE"
-    # diesel_vehicle = "DIESEL_VEHICLE" # Verplaatst naar consumption-assets!
-    electrolyser = "ELECTROLYSER"
-    curtailer = "CURTAILER"
-    methane_chp = "METHANE_CHP"
-```
 ### ElectricHOB en GasHOB
 
 Dit zijn beide conversion asses, ElectricHOB gebruikt de bestaande asset "ELECTRIC_HEATER", GasHOB gebruikt de bestaande asset "GAS_BURNER"
