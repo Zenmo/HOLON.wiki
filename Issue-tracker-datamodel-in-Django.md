@@ -30,10 +30,12 @@ dat is geen showstopper
 
 ### Missend attribuut "category"
 Electric grid nodes krijgen geen attribuut "category" : "ELECTRICITY" mee
-zelfde verhaal bij de gridconnections, daar mist het attribuut:
+
+Zelfde verhaal bij de gridconnections, daar mist het attribuut:
 "category": "BUILDING" (of iets anders dan building, maar iig "category" mist dus!)
 De production gridconnections krijgen dat attribuut wel mee trouwens
-alle energy assets missen het attribuut "category" ook...
+
+En als klap op de vuurpijl, geen van de energy assets heeft het attribuut "category" 
 
 ### Verkeerde waarde "insulation_label"
 nog een error: django geeft nu "insulation_label": -1, (een integer dus), terwijl anylogic een string verwacht (die mag overigens leeg zijn!)
