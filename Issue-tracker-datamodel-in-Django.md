@@ -40,4 +40,3 @@ En als klap op de vuurpijl, geen van de energy assets heeft het attribuut "categ
 ### Verkeerde waarde "insulation_label"
 nog een error: django geeft nu "insulation_label": -1, (een integer dus), terwijl anylogic een string verwacht (die mag overigens leeg zijn!)
 dat laatste is geloof ik alleen bij de building grid connection
-ennnn 
