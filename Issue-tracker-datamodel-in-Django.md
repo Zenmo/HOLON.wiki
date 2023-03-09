@@ -1,3 +1,10 @@
+### Extra attribuut voor EnergyHolon actor
+We zouden nog het volgende attribuut willen toevoegen voor EnergyHolon actoren:
+``` python
+"p_gridNodeUnderResponsibility" : "E2"
+```
+Die E2 is eigenlijk de foreign-key van een electric grid node. Maar als ducttape-oplossing zou het ook gewoon een string kunnen zijn. Ik heb het nu als een wildcard toegevoegd aan de EnergyHolon van de bedrijventerrein-case.
+
 ### Actor-attribuut 'group'
 Kan ik de choice-list uitbreiden? Met velden als GridOperators,EnergySuppliers,EnergyHolons,AdministrativeHolons, etc.?
 -> Seth gaat nieuwe group labels mogelijk maken.
