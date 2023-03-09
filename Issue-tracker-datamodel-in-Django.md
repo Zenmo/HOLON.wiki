@@ -20,4 +20,4 @@ Als ik nu een contract aanmaak en bij scope een actor kies, bijvoorbeeld actor3 
  "contractScope": 3,
 ```
 
-Terwijl de id van die actor "sup3" is, niet alleen maar "3". Dit matcht dus niet, en geeft fouten in anylogic!
+Terwijl de id van die actor "sup3" is, niet alleen maar "3". Dit matcht dus niet, en geeft fouten in anylogic! -> Seth gaat fixen...
