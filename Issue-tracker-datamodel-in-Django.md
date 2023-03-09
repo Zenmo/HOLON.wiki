@@ -24,3 +24,18 @@ Terwijl de id van die actor "sup3" is, niet alleen maar "3". Dit matcht dus niet
 
 ### Contract types
 Als je een 'connection contract' toevoegt, moet je nog steeds het veld ContractType kiezen, en kun je er dus een tax/delivery/transport contract van maken. Dat is dubbelop? (hetzelfde geldt voor toevoegen tax contract, delivery contract en transport contract)
+
+bij de transport en tax contracts is het default contactType nog steeds Delivery
+dat is geen showstopper
+
+### Missend attribuut "category"
+Electric grid nodes krijgen geen attribuut "category" : "ELECTRICITY" mee
+zelfde verhaal bij de gridconnections, daar mist het attribuut:
+"category": "BUILDING" (of iets anders dan building, maar iig "category" mist dus!)
+De production gridconnections krijgen dat attribuut wel mee trouwens
+alle energy assets missen het attribuut "category" ook...
+
+### Verkeerde waarde "insulation_label"
+nog een error: django geeft nu "insulation_label": -1, (een integer dus), terwijl anylogic een string verwacht (die mag overigens leeg zijn!)
+dat laatste is geloof ik alleen bij de building grid connection
+ennnn 
