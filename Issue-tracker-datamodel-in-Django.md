@@ -23,12 +23,13 @@ en
 "category": "WINDFARM"
 ...
 ```
+-> Gebruik production grid connection.
 
 ### non firm actor 
 Dit is geen ding meer, mag weg!
 
 ### heat conversion asset
-Het veld 'capacityHeat_kW' mist! Wordt deze nu default ingevuld?
+Het veld 'capacityHeat_kW' mist! Wordt deze nu default ingevuld? -> Gebruik chemical conversion asset.
 
 ### Contract scope
 Als ik nu een contract aanmaak en bij scope een actor kies, bijvoorbeeld actor3 (SUPPLIERENERGY), dan komt er in de json te staan:
