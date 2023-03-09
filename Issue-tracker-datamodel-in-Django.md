@@ -4,3 +4,20 @@
 ### Grid connections
 De nfATO-attributen van de grid connection agents zijn obsolete! Mogen dus weg, want dit is verwarrend.
 
+De categorien "Grid Battery grid connection", "Wind Farm grid connection" missen!
+In de JSON moeten dit gridconnections worden met de attributen:
+
+
+``` python
+...
+"category": "GRIDBATTERY"
+...
+```
+
+en
+
+``` python
+...
+"category": "WINDFARM"
+...
+```
