@@ -24,3 +24,6 @@ en
 
 ### non firm actor 
 Dit is geen ding meer, mag weg!
+
+### heat conversion asset
+Het veld 'capacityHeat_kW' mist! Wordt deze nu default ingevuld?
