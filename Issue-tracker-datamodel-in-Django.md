@@ -21,3 +21,6 @@ en
 "category": "WINDFARM"
 ...
 ```
+
+### non firm actor 
+Dit is geen ding meer, mag weg!
