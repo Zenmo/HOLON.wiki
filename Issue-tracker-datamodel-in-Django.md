@@ -6,24 +6,7 @@ Kan ik de choice-list uitbreiden? Met velden als GridOperators,EnergySuppliers,E
 ### Grid connections
 De nfATO-attributen van de grid connection agents zijn obsolete! Mogen dus weg, want dit is verwarrend.
 
-De categorien "Grid Battery grid connection", "Wind Farm grid connection" missen!
-In de JSON moeten dit gridconnections worden met de attributen:
-
-
-``` python
-...
-"category": "GRIDBATTERY"
-...
-```
-
-en
-
-``` python
-...
-"category": "WINDFARM"
-...
-```
--> Gebruik production grid connection.
+De categorien "Grid Battery grid connection", "Wind Farm grid connection" missen! -> Gebruik production grid connection.
 
 ### non firm actor 
 Dit is geen ding meer, mag weg!
