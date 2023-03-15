@@ -1,5 +1,7 @@
 # Voorgestelde aanpassingen datamodel n.a.v. integratietests met AnyLogic
 
+Hieronder enkele wijzigingen op basis van erros in AnyLogic.
+
 ## Cooking conversion assets - Category
 -> GAS_PIT (en waarschijnlijk ook EHOB) asset **Category** = **CONVERSION** i.p.v. **GENERIC**
 
