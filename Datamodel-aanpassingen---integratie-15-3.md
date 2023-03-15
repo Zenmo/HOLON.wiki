@@ -10,6 +10,6 @@ Gridconnection category: "DISTRICT_HEATING", bestaat niet in het model, daar hee
 
 ## Heat Conversion assets: veldnaam aanpassing
 Geldt denk ik voor alle subtypen van heatConversion assets:
-"deliveryTemp_degc" in de json-file -> "deliveryTemp_degC"
+"deliveryTemp_degc" in de json-file -> "deliveryTemp_degC" (met hoofdletter C).
 
 Anders pakt het model het niet op, en inconsistent met andere xTemp_degC's-velden.
