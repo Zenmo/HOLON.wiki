@@ -1,6 +1,6 @@
 # Voorgestelde aanpassingen datamodel n.a.v. integratietests met AnyLogic
 
-Hieronder enkele wijzigingen op basis van errors in AnyLogic met jsons uit het CMS-endpoint.
+Hieronder enkele wijzigingen op basis van errors in AnyLogic met jsons uit het CMS-endpoint t.g.v. datamodel.
 
 ## Cooking conversion assets - Category
 -> GAS_PIT (en waarschijnlijk ook EHOB) asset **Category** = **CONVERSION** i.p.v. **GENERIC**
